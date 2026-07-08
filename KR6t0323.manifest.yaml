@@ -1,0 +1,63 @@
+canonical_identifier: bkk:krp/KR6t0323/v1
+canonical_location: https://kanripo.org/bkk/KR6t0323/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
+assets:
+  parts:
+  - {seq: 1, filename: KR6t0323_001.yaml, hash: 'sha256:9d69b7c342d3eeccc55ccfd503a55b8806748a274379ece0684c95f55ddc5b14'}
+  - {seq: 2, filename: KR6t0323_002.yaml, hash: 'sha256:af14e52933d07f1f6178598b0b44f597ca57cfaebfcb376515f3d06b1ed28ddd'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6t0323_001.markers.yaml, hash: 'sha256:f6ce38caf8c75aa088283c2e0de78e6a35c70f4591a5a74b55be091ddfaa3070'}
+  - {seq: 2, role: markers, filename: assets/KR6t0323_002.markers.yaml, hash: 'sha256:88349cdd7d45318d20744c810b8799d91b617ba2e4341f76eef23136939151ea'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 1235
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 1229
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6t0323_T_002-0310c11.h.2
+    span:
+    - body
+    - 0
+    - 1229
+  label: 父子相迎下
+  type: section
+  level: 2
+metadata:
+  title: 父子相迎
+  identifiers:
+    krp: KR6t0323
+    canon: T
+    vol: '83'
+    'no': '2617'
+  tags:
+    kr-categories: KR6t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0323.xml
+  edition:
+    short: bkk
+hash: sha256:1d22ef2c4062ee67d8a1814b1409c070ae2e624c33e36a1c788f0a42dcc1f920
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
+editions:
+- short: T
